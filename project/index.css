@@ -1,0 +1,325 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: rgb(118, 216, 252);
+}
+.nav{
+    width:100vw;
+    height: 7vh;
+    position: sticky;
+    top: 0;
+    background-color: rgb(138, 110, 252);
+    display: flex;
+    align-items: center;
+}
+/* navleft */
+.navleft{
+    width: 50vw;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.navleft .menuicon{
+    display: none;
+}
+.navleft a{
+    color: black;
+    text-decoration: none;
+    opacity: 0.8;
+    font-size: 1.8rem;
+    text-align: center;
+}
+.navleft a:hover{
+    opacity: 1;
+    color: rgb(255, 255, 255);
+    text-decoration:underline;
+    border: 2px solid rgb(251, 232, 232);
+}
+/* navright */
+.navright{
+    width: 50vw;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.navright a{
+    text-decoration: none;
+    color: black;
+    opacity: 0.8;
+    font-size: 1.8rem;
+    text-align: center;
+}
+.navright a:hover{
+    opacity: 1;
+    color: white;
+    text-decoration:underline;
+    border: 2px solid rgb(251, 232, 232);
+}
+.rightnavanchor{
+    padding: 0 1rem;
+}
+/* middle part */
+.main1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url(h1.jpg);
+    background-size: cover;
+    max-height:100vh;
+    transition: all ease-out 2s;
+}
+.main1:hover{
+    background-image: url(h2.jpg);
+    background-size: cover;
+}
+/* leftmain */
+.leftmain{
+    height: 100vh;
+    margin-top: 1rem;
+}
+.lefthead{
+    text-align: center;
+    color: black;
+    line-height: 3rem;
+    padding: 15px;
+}
+.lefthead .lefthead1{
+    transition: all ease-out 0.5s;
+    font-size: 6rem;
+    padding: 10px;
+    margin: 10px;
+    font-weight: 700;
+}
+.lefthead .lefthead2{
+    transition: all ease-out 0.5s;
+    font-size: 1.5rem;
+    padding: 10px;
+    font-weight: 600;
+}
+.lefthead .lefthead1:hover{
+    color:blue;
+    transform: scale(1.1);
+}
+.lefthead .lefthead2:hover{
+    color:blue;
+    transform: scale(1.1);
+}
+/* searchbox */
+.searchboxcontainer{
+    padding: 1rem 7rem;
+}
+.searchbox{
+    opacity: 0.6;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* margin-left: 8vw; */
+    /* width: 35vw; */
+    background-color: white;
+    border: 1px solid black;
+    gap: 10px;  
+    border-radius: 15px; 
+    padding: 0 10px;  
+    transition: all ease-out 0.5s;
+    overflow: hidden;
+}
+.searchbox input{
+    width: 40vw;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 20px; 
+    background-color: transparent;  
+}                                 
+.searchbox:hover{
+    box-shadow: 3px 3px 4px rgb(159, 159, 159) ;
+    transform: scale(1.1);
+    background-color: #eee;
+    border: 2px solid black;
+    color: black;
+    opacity: 1;
+}                 
+/* middle part next */
+.main2{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    background-color: antiquewhite;
+}
+.main2heading1{
+    padding: 0.4rem;
+    text-align: center;
+    font-size: 3rem;
+    font-weight: 548;
+    transition: all ease-out 0.5s;
+}
+.main2heading1:hover{
+    font-size: 3.3rem;
+    text-shadow: rgb(251, 176, 176);
+}
+.main2heading2{
+    padding: 0.4rem;
+    text-align: center;
+    opacity: 0.9;
+    transition: all ease-out 0.5s;
+}
+.main2heading2:hover{
+    font-size: 1rem;
+    text-shadow: rgb(251, 176, 176);
+}
+.container{
+    height: 40vh;
+    border-radius: 0.4rem;
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+/* card 1 */
+.card1{
+    padding: 1rem 1rem;
+    margin: 1rem;
+    background-color: rgb(255, 255, 255);
+    border: 0.5px solid rgb(201, 200, 200);
+    border-radius: 2rem 0;
+    height: 35vh;
+    width: 200px;
+    transition: all 0.5s ease-out
+}
+.icon1{
+    padding: 1rem;
+    position: relative;
+}
+.icon1 i{
+    padding: 1rem;
+    height: 5rem;
+    width: 5rem;
+    background-color:rgb(253, 211, 211);
+    border-radius: 50%;
+    color: rgb(248, 20, 20);
+    font-size: 40px;
+    text-align: center;
+}
+.aboutcard1{
+    padding: 0.4rem;
+    
+}
+.aboutcard1 .cardheading1{
+    padding: 0.8rem;
+    font-size: 1.1rem;
+}
+.aboutcard1 .cardheading2{
+    opacity: 0.8;
+    font-size: 0.8rem;
+}
+.card1:hover{
+    background-color: rgb(250, 234, 215);
+    transform: scale(1.1);
+    box-shadow: 3px 3px 14px 1px black ;
+}
+/* card 2 */
+.card2{
+    padding: 1rem 1rem;
+    margin: 1rem;
+    background-color: rgb(255, 255, 255);
+    border-radius: 2rem 0;
+    border: 0.5px solid rgb(201, 200, 200);
+    height: 35vh;
+    width: 200px;
+    transition: all 0.5s ease-out;
+}
+.icon2{
+    padding: 1rem;
+    position: relative;
+}
+.icon2 i{
+    padding: 1rem;
+    height: 5rem;
+    width: 5rem;
+    background-color:rgb(195, 227, 195);
+    border-radius: 50%;
+    color: green;
+    font-size: 40px;
+    text-align: center;
+}
+.aboutcard2{
+    padding: 0.4rem;
+    
+}
+.aboutcard2 .cardheading1{
+    padding: 0.8rem;
+    font-size: 1.1rem;
+}
+.aboutcard2 .cardheading2{
+    opacity: 0.8;
+    font-size: 0.8rem;
+}
+.card2:hover{
+    background-color: rgb(234, 253, 251);
+    transform: scale(1.1);
+    box-shadow: 3px 3px 14px 1px black ;
+}
+/* card 3 */
+.card3{
+    padding: 1rem 1rem;
+    margin: 1rem;
+    background-color: rgb(255, 255, 255);
+    border-radius: 2rem 0;
+    border: 0.5px solid rgb(201, 200, 200);
+    height: 35vh;
+    width: 200px;
+    transition: all 0.5s ease-out;
+}
+.icon3{
+    padding: 1rem;
+    position: relative;
+}
+.icon3 i{
+    padding: 1rem;
+    height: 5rem;
+    width: 5rem;
+    background-color:rgb(252, 247, 217);
+    border-radius: 50%;
+    color:yellow;
+    font-size: 40px;
+    text-align: center;
+}
+.aboutcard3{
+    padding: 0.4rem;
+    
+}
+.aboutcard3 .cardheading1{
+    padding: 0.8rem;
+    font-size: 1.1rem;
+}
+.aboutcard3 .cardheading2{
+    opacity: 0.8;
+    font-size: 0.8rem;
+}
+.card3:hover{
+    background-color: rgb(248, 251, 233);
+    transform: scale(1.1);
+    box-shadow: 3px 3px 14px 1px black ;
+}
+/* /media  query */
+@media (max-width:700px){
+    .navleft{
+        display: none;
+    }
+    /* .navleft .menuicon{
+        display: ;
+    }  */
+    .lefthead .lefthead1{
+        font-size: 3rem;
+    }
+    .lefthead .lefthead2{
+        font-size: 1.5rem;
+    }
+}

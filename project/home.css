@@ -1,0 +1,139 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: rgb(244, 241, 241);
+}
+.nav{
+    width:100vw;
+    height: 7vh;
+    position: sticky;
+    top: 0;
+    background-color: rgb(138, 110, 252);
+    display: flex;
+    align-items: center;
+}
+/* navleft */
+.navleft{
+    width: 50vw;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.navleft .menuicon{
+    display: none;
+}
+.navleft a{
+    color: black;
+    text-decoration: none;
+    opacity: 0.8;
+    font-size: 1.8rem;
+    text-align: center;
+}
+.navleft a:hover{
+    opacity: 1;
+    color: rgb(255, 255, 255);
+    text-decoration:underline;
+    border: 2px solid rgb(251, 232, 232);
+}
+/* navright */
+.navright{
+    width: 50vw;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.navright a{
+    text-decoration: none;
+    color: black;
+    opacity: 0.8;
+    font-size: 1.8rem;
+    text-align: center;
+}
+.navright a:hover{
+    opacity: 1;
+    color: white;
+    text-decoration:underline;
+    border: 2px solid rgb(251, 232, 232);
+}
+.rightnavanchor{
+    padding: 0 1rem;
+}
+.title{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+.title .heading1{
+    font-size: 3rem;
+    padding: 10px;
+}
+.title .heading2{
+    font-size: 1rem;
+    opacity: 0.7;
+}
+.option{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    background-color: rgb(208, 198, 198);
+    border-radius: 10px;
+    min-width: 40vw;
+    border: 2px solid rgb(160, 157, 157);
+}
+.option .rent .rent1{
+    padding: 0.2rem;
+    font-size: 1rem;
+    min-width: 7vw;
+    min-height: 5vh;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 5px;
+    margin: 1vmin;
+}
+.rent1{
+    border: 2px solid black;
+}
+.option .city .city1{
+    padding: 0.2rem;
+    font-size: 1rem;
+    min-width: 7vw;
+    min-height: 5vh;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 5px;
+    margin: 1vmin;
+}
+.city1{
+    border: 2px solid black;
+}
+.option .maxprice .maxprice1{
+    padding: 0.2rem;
+    font-size: 1rem;
+    min-width: 7vw;
+    min-height: 5vh;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 5px;
+    margin: 1vmin;
+}
+.maxprice1{
+    border: 2px solid black;
+}
+.option .search{
+    padding: 0.2rem;
+    font-size: 1rem;
+    min-width: 7vw;
+    min-height: 5vh;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 5px;
+    margin: 1vmin;
+    background-color: white;
+}
